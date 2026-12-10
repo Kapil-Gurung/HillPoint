@@ -13,7 +13,7 @@
     --border: #d4d4d4;
     --shadow: 0 4px 20px rgba(10, 31, 61, 0.1);
     --shadow-lg: 0 10px 40px rgba(10, 31, 61, 0.2);
-    --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
     --radius: 8px;
     --glossy: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 50%, rgba(255,255,255,0) 100%);
 }
