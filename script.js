@@ -11,8 +11,8 @@
             <div class="preloader-logo">
                 <i class="fas fa-graduation-cap"></i>
             </div>
-            <h3>Hill Point</h3>
-            <p>Secondary School Class 10</p>
+            <h3>Hill Point Secondary School</h3>
+            <p>By Kapil Gurung & Dipson Thapa Magar</p>
             <div class="preloader-bar">
                 <div class="preloader-progress"></div>
             </div>
